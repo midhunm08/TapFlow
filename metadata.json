@@ -1,0 +1,6 @@
+{
+  "name": "TapFlow",
+  "description": "Offline-first macro recorder, visual step editor, and time-based automation scheduler built on Android Accessibility Services with zero network permissions and automatic password redaction.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
